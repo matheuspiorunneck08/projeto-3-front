@@ -1,0 +1,59 @@
+/* VARIVEIS GLOBAIS */
+:root{
+    --color-primary:#722ed3;
+    --bg-dark:#141414;
+    --bg-card:#1ff1f1;
+    --text-color:#aff;
+    --btn-color: #00ff88;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+body{
+    background:var(--bg-dark);
+    color:var(--text-color);
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.8);
+    padding:20px 5%;
+
+}
+
+.logo{
+    font-size:1.5rem;
+    font-weight:600;
+}
+
+.logo span{
+    color:var(--btn-color);
+}
+
+nav ul{
+    display:flex;
+    list-style:nome;
+}
+
+nav ul li{
+    padding:0 15px;
+}
+
+nav ul li a{
+    color:var(--text-color);
+    text-decoration:none;
+}
+
+nav ul li a{
+    color:var(--btn-color);
+}
+
+nav ul a:hover{
+    color:var(--btn-color);
+}
