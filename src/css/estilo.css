@@ -57,3 +57,62 @@ nav ul li a{
 nav ul a:hover{
     color:var(--btn-color);
 }
+
+#container{
+    padding: 40px 15%;
+}
+
+.card{
+    display: grid;
+    grid-te,plat-columns: reapeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:20px;
+}
+
+.produto-card{
+    background:var(--bg-card);
+    border-radios:10px;
+    overflow:hidden;
+    transition:tranform 0.3 ease;
+    border:1px solid var(--text-color)
+}
+
+.produto-card:hover{
+    tramform:translateY(-10px);
+    border-color:yellow;
+}
+
+.produto-card img{
+    width:100%;
+    height:auto;
+}
+
+.card-context{
+    padding:15px;
+    text-align:center;
+    color:var(--bg-dark);
+    font-weight:700;
+}
+
+.preco{
+    font-size:1.2 rem;
+    color:red;
+    font-weight:700;
+    margin:10px 0;
+}
+
+.btn-comprar{
+    background:purple;
+    color var(--text-color);
+    border:none;
+    padding:10px 20px;
+    border-radius:10px;
+    cursor:zoom-in
+    width:70;
+}
+
+.btn-comprar:hover{
+background:var(--btn-comprar)
+color:var(--bg-dark);
+transform: scale(1.2)
+}
